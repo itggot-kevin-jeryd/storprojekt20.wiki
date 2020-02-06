@@ -1,3 +1,5 @@
 Welcome to the storprojekt20 wiki!
 
 16/1 - Idag har jag skapat min github, laddat ner lite grejer och planerat hur jag ska lösa en funktionalitet, hur jag ska skapa nya diskussionstrådar för varje låt och även kunna sortera kommentarer efter nyast kommenterat istället för först kommenterat. 
+
+6/2 - Har börjat tänka på att jag kommer behöva ändra mina routes så "Restful routes" sättet. Eftersom jag började detta projektet lite innan vi formellt började med det lägger jag till lite av vad jag har gjort innan jag började med dokumentationen. Jag började med att skriva ner vad jag behövde till min hemsida. Jag var väldigt säker på att jag ville göra någon typ av musikforum-hemsida. Eftersom jag hade en vision av att alla skulle kunna lyssna på allas musik så behövde jag en public mapp som höll i all musik. Jag började med att göra en framsida som laddade upp alla filer som låg i public mappen (fortsättning kommer)
