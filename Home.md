@@ -8,3 +8,5 @@ Welcome to the storprojekt20 wiki!
 
 12/3 - Skapade en profil där man kan se vilka kommentarer som är ens egna, i vilken låt de ligger samt även vilka låtar man själva laddat upp. Dessa har även en del av CRUD system på sig, men inte fullt ut. På kommentarerna kan man reada, creata och uppdatera. Låtarna kan man skapa, reada(lyssna på) och deleta. Tillsammans är de hela CRUD.
 
+16/4 - Påbörjade dokumenation av min controller, app.rb. Saker jag behöver göra är : Implementera ett kategorisystem så att jag får många till många relation. Behöver även överföra validering och databasinteraktion till min model.rb som just nu är tom.
+
