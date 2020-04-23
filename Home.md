@@ -10,3 +10,5 @@ Welcome to the storprojekt20 wiki!
 
 16/4 - Påbörjade dokumenation av min controller, app.rb. Saker jag behöver göra är : Implementera ett kategorisystem så att jag får många till många relation. Behöver även överföra validering och databasinteraktion till min model.rb som just nu är tom.
 
+24/4 - Gjorde klart model.rb
+
