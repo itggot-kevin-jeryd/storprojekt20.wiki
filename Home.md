@@ -12,3 +12,4 @@ Welcome to the storprojekt20 wiki!
 
 24/4 - Gjorde klart model.rb
 
+26/4 - Gjorde en major remake på hur jag läser in musikfilerna och visar dem. Innan behövde jag starta om servern varje gång jag ville se de nya låtarna på hemsidan vilket va rätt så suboptimalt. Nu använder jag "before-funktionen" som laddar om alla filerna varje gång jag ändrar flik eller något sånt. Det va den stora förändringen jag gjorde.
